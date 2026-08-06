@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">后台弹窗探针</string>
+    <string name="wallpaper_label">探针动态壁纸</string>
+    <string name="tile_label">探针拉起</string>
+    <string name="probe_channel_name">探针通知</string>
+    <string name="probe_channel_desc">用于测试后台通知与全屏 Intent</string>
+</resources>
