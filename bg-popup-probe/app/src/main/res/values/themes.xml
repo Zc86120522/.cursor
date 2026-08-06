@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BgPopupProbe" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/probe_primary</item>
+        <item name="colorPrimaryVariant">@color/probe_primary</item>
+        <item name="colorSecondary">@color/probe_accent</item>
+        <item name="android:statusBarColor">@color/probe_primary</item>
+        <item name="android:navigationBarColor">@color/probe_bg</item>
+        <item name="android:windowBackground">@color/probe_bg</item>
+    </style>
+</resources>
